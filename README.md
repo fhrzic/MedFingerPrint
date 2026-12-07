@@ -64,7 +64,7 @@ PDF report (first four of ten pages, TotalSegmentator v3):
 ![PDF report pages](docs/images/report_pages.png)
 
 Images shown are from the public FracAtlas, TotalSegmentator, SAROS, AMOS, Pediatric-CT-SEG and
-CQ500 datasets (see [Supported data](#supported-data)).
+CQ500 datasets (see [Supported data](#supported-data)). The complete reports for all nine datasets are available in the `Generated_Fingerprints` folder.
 
 ## Installation
 
